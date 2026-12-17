@@ -1,0 +1,8 @@
+{
+  "name": "Remix Legal Insight Transcriber",
+  "description": "Local-storage legal audio and video transcription, FFmpeg audio extraction, speaker diarization, contradiction analysis, and structured legal report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
